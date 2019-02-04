@@ -4,3 +4,16 @@ Functional compactness comprises both of travel times from a central point (i.e.
 
 
 An important finding is that there is not a simple linear relationship between ZIP Code population and functional compactness. Rather, while a high population is a necessary condition for a non-functionally compact ZIP code, it is not sufficient. There are eight outlier ZIP codes with cumulative travel times over 100. Therefore, it would appear to be the case that while most ZIP codes make effective use of minimizing population and taking advantage of transportation infrastructure, there are some ZIP Codes that can be considered overburdened and susceptible to mailing inefficiencies, such as delayed or lost packages. 
+
+
+![example_zip](https://user-images.githubusercontent.com/47302709/52214916-e1b1ad00-2860-11e9-84b7-081d929d3fd0.jpg)
+
+
+![zip_fxncomp_hist](https://user-images.githubusercontent.com/47302709/52180942-0141ca80-27ba-11e9-856e-d6e5fbd141a6.jpg)
+
+
+##Texas ZIP Code Functional Compactness
+![texas_zips_map](https://user-images.githubusercontent.com/47302709/52180834-00f4ff80-27b9-11e9-84e9-853bf08c3d49.jpg)
+
+##Distribution of ZIP Code Functional Compactness by Logged Population
+![zip_pop_by_comp](https://user-images.githubusercontent.com/47302709/52180856-34378e80-27b9-11e9-9949-13f20eb3038d.jpg)
