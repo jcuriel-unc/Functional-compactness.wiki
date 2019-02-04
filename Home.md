@@ -11,7 +11,7 @@ Below is an example of relevant points of interest within the ZIP code 75098. Th
 
 The script then extracts the coordinates from the ZCTA and CBG centroid data and creates a dyadic data set. The dyadic data is then run through a loop that calculates and stores the travel times and distances between a set of coordinates. In total, there are 216,865 travel time requests. At least two requests can be made every second, which leads the total run time for every ZIP code within the U.S. at approximately 30 hours. However, in order to take advantage of the free 20,000 requests attainable per day with the Google API, the script runs calculations by state and up to 20,000 requests. Upon completion, the script weights the travel time between by CBG population, and then computes the cumulative travel time per ZIP code by population weighted hours. Therefore, a ZIP code can be considered compact by reducing the population, making use of efficient transportation infrastructure, or both.
 
-## Texas ZIP Code Functional Compactness
+
 ![texas_zips_map](https://user-images.githubusercontent.com/47302709/52180834-00f4ff80-27b9-11e9-84e9-853bf08c3d49.jpg)
 
 
@@ -29,3 +29,5 @@ An important finding is that there is not a simple linear relationship between Z
 
 ## Distribution of ZIP Code Functional Compactness by Logged Population
 ![zip_pop_by_comp](https://user-images.githubusercontent.com/47302709/52180856-34378e80-27b9-11e9-9949-13f20eb3038d.jpg)
+
+Also note that in regards to Texas, most the cumulative travel times are well under 100 hours. Even for Texas's largest ZIP code within El Paso, the cumulative travel time is only 62 hours. 
